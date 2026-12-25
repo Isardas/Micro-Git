@@ -1,7 +1,7 @@
 [project]
-name = "pygit"
+name = "micro-git"
 version = "0.1.0"
-description = ""
+description = "Python implemention of git version control system"
 authors = [
     {name = "Sujal Suri",email = "sujalsuri@outlook.com"}
 ]
@@ -10,8 +10,6 @@ requires-python = ">=3.14"
 dependencies = [
 ]
 
-[tool.poetry]
-packages = [{include = "pygit", from = "src"}]
 
 [build-system]
 requires = ["poetry-core>=2.0.0,<3.0.0"]
